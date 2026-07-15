@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>❤️ Χρόνια Πολλά Αγάπη Μου ❤️</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:linear-gradient(180deg,#ffd6e7,#fff);
+    overflow:hidden;
+    text-align:center;
+}
+
+.container{
+    position:relative;
+    z-index:10;
+    margin-top:60px;
+}
+
+h1{
+    color:#e91e63;
+    font-size:55px;
+}
+
+h2{
+    color:#ff4081;
+    margin-top:15px;
+    font-size:35px;
+}
+
+p{
+    color:#555;
+    font-size:24px;
+    margin-top:30px;
+}
+
+/* Αν θέλεις φωτογραφία */
+/*
+img{
+    width:300px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+    margin-top:30px;
+}
+*/
+
+a{
+    display:inline-block;
+    margin-top:35px;
+    padding:18px 30px;
+    background:#ff4f8b;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-size:22px;
+    transition:.3s;
+}
+
+a:hover{
+    transform:scale(1.08);
+    background:#e91e63;
+}
+
+/* Καρδιές */
+
+.heart{
+    position:fixed;
+    top:-50px;
+    color:#ff4f8b;
+    animation:fall linear infinite;
+}
+
+@keyframes fall{
+
+0%{
+transform:translateY(-100px);
+opacity:1;
+}
+
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+
+}
+
+.footer{
+    margin-top:60px;
+    font-size:28px;
+    color:#d81b60;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ Χρόνια Πολλά Αγάπη Μου ❤️</h1>
+
+<h2>Σ' αγαπάω πολύ! 💖</h2>
+
+<!-- Αν θέλεις φωτογραφία -->
+<!-- <img src="photo.jpg"> -->
+
+<p>
+Σε ευχαριστώ που μου δίνεις ζωή κάθε μέρα.
+<br><br>
+Είσαι το πιο όμορφο δώρο που μου χάρισε η ζωή.
+❤️
+</p>
+
+<a href="https://drive.google.com/file/d/14DoMYmrojoXZVn0UCYwl0wyk1EtMSUXO/view?usp=drivesdk" target="_blank">
+🎵 Πάτησε εδώ για να ακούσεις το τραγούδι μας
+</a>
+
+<div class="footer">
+
+❤️ Για Πάντα Μαζί ❤️
+
+</div>
+
+</div>
+
+<script>
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(20+Math.random()*25)+"px";
+
+heart.style.animationDuration=(5+Math.random()*6)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},11000);
+
+}
+
+setInterval(createHeart,250);
+
+</script>
+
+</body>
+</html>
